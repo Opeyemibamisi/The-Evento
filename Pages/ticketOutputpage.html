@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ticket Confirmation</title>
+    <link rel="stylesheet" href="../styles/ticketOutputStyle.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0e0404 0%, #1d0808 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      #display {
+        width: 100%;
+        max-width: 600px;
+      }
+
+      .ticket-container {
+        background: rgba(255, 255, 255, 0.89);
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+      }
+
+      .ticket-header {
+        background: linear-gradient(135deg, #8b0000 0%, #8b0000 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .ticket-header h1 {
+        font-size: 2rem;
+        /* margin-bottom: 10px; */
+      }
+
+      .confirmation-date {
+        font-size: 0.9rem;
+        opacity: 0.9;
+      }
+
+      .ticket-details {
+        padding: 20px;
+      }
+
+      .detail-section {
+        margin-bottom: 25px;
+        padding-bottom: 0px;
+        border-bottom: 1px solid #eee;
+      }
+
+      .detail-section:last-of-type {
+        border-bottom: none;
+      }
+
+      .detail-section h2 {
+        font-size: 1.1rem;
+        color: #333;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+
+      .detail-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        font-size: 0.95rem;
+      }
+
+      .detail-row .label {
+        color: #666;
+        font-weight: 500;
+      }
+
+      .detail-row .value {
+        color: #333;
+        font-weight: 600;
+        text-align: right;
+      }
+
+      .detail-row.total {
+        background: #f5f5f5ea;
+        padding: 15px;
+        border-radius: 5px;
+        font-size: 1.1rem;
+        margin-top: 10px;
+      }
+
+      .detail-row.total .label {
+        color: #8b0000;
+      }
+
+      .detail-row.total .value {
+        color: #8b0000;
+        font-size: 1.3rem;
+      }
+
+      .ticket-actions {
+        display: flex;
+        gap: 10px;
+        padding: 20px 30px;
+        background: #f9f9f9;
+        justify-content: center;
+      }
+
+      .btn {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        background: #8b0000;
+        color: white;
+        cursor: pointer;
+        font-size: 0.95rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .btn:hover {
+        background: #8b0000;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn-secondary {
+        background: #666;
+      }
+
+      .btn-secondary:hover {
+        background: #444;
+      }
+
+      p {
+        text-align: center;
+        padding: 20px;
+      }
+
+      p a {
+        color: #d10000;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      p a:hover {
+        text-decoration: underline;
+      }
+
+      @media print {
+        body {
+          background: white;
+        }
+
+        .ticket-actions {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="display" id="display">
+      <!-- ticket details will show here -->
+    </div>
+    <script type="module" src="../Js file/ticketOutputPage.js"></script>
+  </body>
+</html>

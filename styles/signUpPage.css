@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2b0808 0%, #200505 100%);
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 20px 35px rgba(238, 12, 12, 0.5);
+  overflow: hidden;
+}
+
+.left-panel {
+  flex: 1;
+  background-image: url(../images/concert-5736160.jpg);
+  background-position: left;
+  background-repeat: no-repeat;
+  border: none;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.left-panel h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  font-weight: 900;
+  /* box-shadow: white 2px 2px 2px; */
+}
+
+.left-panel p {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.left-panel .feature-list {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.left-panel .feature-list li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.left-panel .feature-list i {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.right-panel {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  color: #7a0909;
+}
+
+.logo i {
+  font-size: 28px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.form-header {
+  margin-bottom: 25px;
+}
+
+.form-header h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.form-header p {
+  color: #777;
+  font-size: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  position: relative;
+  flex: 1;
+}
+
+.form-group.full-width {
+  flex: 0 0 100%;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #555;
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.toggle-password-btn:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+.toggle-password-btn:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.password-icon {
+  display: inline-block;
+}
+
+.form-control {
+  width: 100%;
+  padding: 15px 45px 15px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.password-wrapper .form-control {
+  padding-right: 45px;
+}
+
+.form-control:focus {
+  border-color: #cb1111;
+  box-shadow: 0 0 0 2px rgba(106, 17, 203, 0.2);
+  outline: none;
+}
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+#terms {
+  color: #5a0303;
+}
+
+.terms input {
+  margin-right: 10px;
+  margin-top: 3px;
+}
+
+.terms label {
+  color: #555;
+  line-height: 1.5;
+}
+
+.terms a {
+  color: #660a0a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.terms a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #9e0d0d 0%, #1a0101 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(121, 10, 10, 0.4);
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+  color: #999;
+}
+
+.login-link {
+  text-align: center;
+  font-size: 15px;
+  color: #201f1f;
+}
+
+.login-link a {
+  color: #5a0303;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+.password-strength {
+  margin-top: 5px;
+  height: 5px;
+  border-radius: 5px;
+  background: #eee;
+  overflow: hidden;
+}
+
+.password-strength-bar {
+  height: 100%;
+  width: 0;
+  transition: width 0.3s, background-color 0.3s;
+}
+#errorMessage {
+  margin-top: 15px;
+  color: red;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    padding: 30px 20px;
+  }
+
+  .right-panel {
+    padding: 30px 25px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

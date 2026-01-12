@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Event Details</title>
+    <link rel="stylesheet" href="../styles/eventDisplayPage.css" />
+    <style>
+      body {
+        font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #333333;
+        padding: 20px;
+      }
+      .event-container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        /* padding-left: 10px; */
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+      .event-hero {
+        width: 100%;
+        height: 550px;
+        overflow: hidden;
+        border-bottom: 1px solid #eee;
+      }
+      .event-hero img {
+        width: 100%;
+        height: 100%;
+        object-fit: bottom;
+        display: block;
+        /* background-size: cover; */
+        background-position: center;
+        /* transform-origin: center center; */
+      }
+      @media (max-width: 600px) {
+        .event-hero {
+          height: 220px;
+        }
+      }
+      .event-body {
+        padding: 24px;
+      }
+      .event-title {
+        font-size: 28px;
+        margin-bottom: 10px;
+      }
+      .event-meta {
+        color: #666;
+        margin-bottom: 16px;
+      }
+      .event-desc {
+        margin-bottom: 18px;
+      }
+      .event-actions {
+        display: flex;
+        gap: 12px;
+      }
+      .btn {
+        padding: 10px 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        background: #d10000;
+        color: #fff;
+      }
+      .btn:hover {
+        background: #8b0000;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+      }
+      .btn-outline {
+        background: #fff;
+        color: #d10000;
+        border: 1px solid #d10000;
+      }
+
+      .btn-outline:hover {
+        background: #d10000;
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+      }
+
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        align-items: center;
+        justify-content: center;
+      }
+      .modal-content {
+        background: #fff;
+        padding: 30px;
+        border-radius: 8px;
+        width: 90%;
+        max-width: 500px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+      .modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .modal-title {
+        font-size: 24px;
+        font-weight: 600;
+      }
+      .close-modal {
+        background: none;
+        border: none;
+        font-size: 28px;
+        cursor: pointer;
+        color: #666;
+      }
+      .ticket-count {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin: 20px 0;
+      }
+      .ticket-count button {
+        width: 40px;
+        height: 40px;
+        border: 1px solid #ddd;
+        background: #f9f9f9;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      .ticket-count span {
+        font-size: 18px;
+        font-weight: 600;
+        min-width: 30px;
+        text-align: center;
+      }
+      .purchase-summary {
+        background: #f5f5f5;
+        padding: 15px;
+        border-radius: 6px;
+        margin: 20px 0;
+      }
+      .summary-item {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+      }
+      .summary-item.total {
+        font-size: 18px;
+        font-weight: 600;
+        color: #d10000;
+        border-top: 1px solid #ddd;
+        padding-top: 10px;
+        margin-bottom: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="event-container" id="event-container">
+      <!-- Event details will be here -->
+    </div>
+
+    <!-- Purchase Modal -->
+    <div class="modal" id="purchase-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">Purchase Tickets</h3>
+          <button class="close-modal" id="closeModal">&times;</button>
+        </div>
+        <div id="purchase-details"></div>
+        <div class="ticket-count">
+          <button id="decrease-tickets">-</button>
+          <span id="ticket-quantity">1</span>
+          <button id="increase-tickets">+</button>
+        </div>
+        <div class="purchase-summary">
+          <div class="summary-item">
+            <span>Ticket Price:</span>
+            <span id="ticket-price">$0.00</span>
+          </div>
+          <div class="summary-item">
+            <span>Quantity:</span>
+            <span id="summary-quantity">1</span>
+          </div>
+          <div class="summary-item total">
+            <span>Total:</span>
+            <span id="total-price">$0.00</span>
+          </div>
+        </div>
+        <button
+          class="btn"
+          id="confirm-purchase"
+          style="width: 100%; margin-top: 15px"
+        >
+          Confirm Purchase
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="../Js file/eventDisplayPage.js"></script>
+  </body>
+</html>
